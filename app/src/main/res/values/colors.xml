@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cosmic_bg">#07090F</color>
+    <color name="cosmic_surface">#101522</color>
+    <color name="cosmic_border">#1A2236</color>
+    <color name="cosmic_primary">#00E5FF</color>
+    <color name="cosmic_secondary">#4F46E5</color>
+    <color name="cosmic_success">#10B981</color>
+    <color name="cosmic_warn">#F59E0B</color>
+    <color name="cosmic_error">#EF4444</color>
+    <color name="cosmic_on_bg">#E8ECF4</color>
+    <color name="cosmic_on_surface">#C4CBD8</color>
+    <color name="cosmic_on_primary">#07090F</color>
+    <color name="cosmic_on_secondary">#FFFFFF</color>
+    <color name="cosmic_outline">#2A3446</color>
+    <color name="cosmic_surface_variant">#161D2E</color>
+    <color name="cosmic_scrim">#80000000</color>
+    <color name="cosmic_orb_glow">#00E5FF</color>
+    <color name="cosmic_orb_core">#4F46E5</color>
+</resources>
